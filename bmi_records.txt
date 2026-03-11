@@ -1,0 +1,3 @@
+Weight: 50.0, Height: 16.4, Age: 17, BMI: 0.19, Category: Underweight
+Weight: 64.0, Height: 1.6, Age: 19, BMI: 25.0, Category: Obese
+Weight: 50.0, Height: 1.5, Age: 19, BMI: 22.22, Category: Normal Weight
